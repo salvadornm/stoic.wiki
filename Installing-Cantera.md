@@ -9,6 +9,7 @@ In summary:
 Cantera uses a programs `scons` to build the executable.
 
 `cd cantera`
+
 `scons build`
 
 `scons install`
