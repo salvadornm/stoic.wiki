@@ -1,4 +1,6 @@
-Install Cantera
+## Mac
+
+
 
 Detailed Instructions to [Compile Cantera](https://cantera.org/install/compiling-install.html)
 
