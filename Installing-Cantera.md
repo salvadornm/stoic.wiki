@@ -1,6 +1,16 @@
 ## Mac
 
+### Requirements
 
+Install homebrew (recommended)
+
+Then install additional
+
+`brew install python scons boost git libomp`
+
+`(brew --prefix)/bin/pip3 install cython numpy ruamel.yaml`
+
+### Install Cantera
 
 Detailed Instructions to [Compile Cantera](https://cantera.org/install/compiling-install.html)
 
